@@ -142,6 +142,24 @@
 .article-body code {
   font-family: var(--font-mono);
 }
+.article-figure {
+  margin: 1.75rem 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+  background: var(--panel);
+}
+.article-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.article-figure figcaption {
+  padding: 0.8rem 1rem;
+  color: var(--muted);
+  font-size: 0.83rem;
+  line-height: 1.5;
+}
 .article-table-wrap {
   overflow-x: auto;
   margin: 1.5rem 0;

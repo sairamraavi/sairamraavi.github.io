@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
+import Image from "next/image";
 import { BlogBrand } from "@/components/blog-brand";
 import { posts } from "@/data/blog";
 
@@ -56,6 +57,20 @@ export default async function Post({
                 {section.paragraphs?.map((paragraph) => (
                   <p key={paragraph}>{paragraph}</p>
                 ))}
+                {section.image && (
+                  <figure className="article-figure">
+                    <Image
+                      src={section.image.src}
+                      alt={section.image.alt}
+                      width={1800}
+                      height={1230}
+                      sizes="(max-width: 900px) 100vw, 1040px"
+                    />
+                    {section.image.caption && (
+                      <figcaption>{section.image.caption}</figcaption>
+                    )}
+                  </figure>
+                )}
                 {section.bullets && (
                   <ul>
                     {section.bullets.map((bullet) => (

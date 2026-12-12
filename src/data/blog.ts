@@ -1,14 +1,21 @@
 import { githubActionsPost } from "./github-actions-guide";
 import { awsFundamentalsPost } from "./aws-fundamentals-guide";
 import { agenticAiAwsPost } from "./agentic-ai-aws-guide";
+import { cloudNativeDevopsCapstonePost } from "./cloud-native-devops-capstone";
 
 export type ArticleTable = { headers: string[]; rows: string[][] };
+export type ArticleImage = {
+  src: string;
+  alt: string;
+  caption?: string;
+};
 export type ArticleSection = {
   heading: string;
   paragraphs?: string[];
   bullets?: string[];
   code?: string;
   table?: ArticleTable;
+  image?: ArticleImage;
 };
 export type Post = {
   slug: string;
@@ -22,6 +29,7 @@ export type Post = {
 };
 
 export const posts: Post[] = [
+  cloudNativeDevopsCapstonePost,
   agenticAiAwsPost,
   {
     slug: "aws-lambda-practical-guide",
