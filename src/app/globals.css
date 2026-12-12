@@ -675,6 +675,58 @@ li {
 .credential h2 {
   font-size: clamp(1.65rem, 2.5vw, 2.65rem);
 }
+.credential-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+.credential-card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+  background: var(--surface-elevated);
+  color: var(--ink);
+  transition:
+    transform 180ms ease,
+    border-color 180ms ease;
+}
+.credential-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent);
+}
+.credential-card img {
+  width: 100%;
+  height: auto;
+  border-bottom: 1px solid var(--line);
+  background: #fff;
+}
+.credential-card span,
+.credential-card strong,
+.credential-card small {
+  margin-inline: 1rem;
+}
+.credential-card span {
+  margin-top: 0.9rem;
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 0.69rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.credential-card strong {
+  margin-top: 0.35rem;
+  font-size: 0.95rem;
+  line-height: 1.35;
+}
+.credential-card small {
+  margin-top: 0.45rem;
+  margin-bottom: 1rem;
+  color: var(--muted);
+}
 .contact-icons {
   display: flex;
   gap: 0.65rem;
@@ -793,7 +845,8 @@ footer p {
   .project-grid,
   .principles,
   .learning ol,
-  .credential {
+  .credential,
+  .credential-cards {
     grid-template-columns: 1fr;
   }
   .proof-strip {

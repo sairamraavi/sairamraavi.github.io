@@ -342,10 +342,40 @@ export default function Home() {
             </div>
             <div>
               <p className="eyebrow">Credentials</p>
-              <p>
-                <b>DevOps learning program</b> — In progress
-              </p>
-              <p>Future AWS and Kubernetes certifications — Planned</p>
+              <div className="credential-cards">
+                <a
+                  className="credential-card"
+                  href="/certifications/microsoft-azure-fundamentals.png"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  <Image
+                    src="/certifications/microsoft-azure-fundamentals.png"
+                    alt="Microsoft Certified Azure Fundamentals certificate"
+                    width={792}
+                    height={612}
+                  />
+                  <span>Microsoft Certified</span>
+                  <strong>Azure Fundamentals (AZ-900)</strong>
+                  <small>Issued December 2026</small>
+                </a>
+                <a
+                  className="credential-card"
+                  href="/certifications/multi-cloud-architecture-devops.png"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  <Image
+                    src="/certifications/multi-cloud-architecture-devops.png"
+                    alt="Certificate for Postgraduate Program in Multi Cloud Architecture and DevOps"
+                    width={1904}
+                    height={1346}
+                  />
+                  <span>Hero Vired and Microsoft</span>
+                  <strong>Postgraduate Program in Multi Cloud Architecture &amp; DevOps</strong>
+                  <small>Completed October 2026</small>
+                </a>
+              </div>
             </div>
           </div>
         </section>
